@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Guia: Como cuidar de plantas em casa</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Guia: Como cuidar de plantas em casa</h1>
+    <nav>
+      <a href="#intro">Início</a>
+      <a href="#escolha">Escolha das plantas</a>
+      <a href="#cuidados">Cuidados</a>
+      <a href="#pragas">Pragas</a>
+      <a href="#dicas">Dicas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="intro">
+      <h2>Introdução</h2>
+      <p>Ter plantas em casa melhora o bem-estar e a qualidade do ar. Aprenda como cuidar bem delas!</p>
+    </section>
+
+    <section id="escolha">
+      <h2>Escolha das Plantas</h2>
+      <p>Prefira plantas de fácil cuidado como espada-de-são-jorge, jiboia e suculentas.</p>
+    </section>
+
+    <section id="cuidados">
+      <h2>Luz e Rega</h2>
+      <p>Coloque as plantas em locais com luz indireta e regue conforme a espécie.</p>
+    </section>
+
+    <section id="pragas">
+      <h2>Pragas e Doenças</h2>
+      <p>Fique atento a folhas amareladas, manchas ou presença de insetos.</p>
+    </section>
+
+    <section id="dicas">
+      <h2>Dicas Extras</h2>
+      <ul>
+        <li>Use vasos com furos</li>
+        <li>Adube a cada 2 meses</li>
+        <li>Limpe as folhas com pano úmido</li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Envie dúvidas para <a href="mailto:contato@plantas.com">contato@plantas.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Guia de Plantas</p>
+  </footer>
+</body>
+</html>
